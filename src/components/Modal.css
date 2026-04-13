@@ -1,0 +1,59 @@
+.modalBackground{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);  /* dark transparent overlay */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modalContainer{
+    background: white;
+    width: 400px;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 0.2s ease-in-out;
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.modalContainer h2{
+    margin: 0 0 15px 0;
+    text-align: center;
+    color: skyblue;
+}
+.modalContainer .body{
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.modalContainer button{
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+.modalContainer input[type="date"]{
+    padding: 6px;
+    margin-top: 8px;
+    width: 100%;
+}
